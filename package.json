@@ -1,0 +1,15 @@
+{
+  "name": "kavish-maths",
+  "private": true,
+  "description": "Kavish Maths: Maths and Add Maths tuition, Grades 7 to 13, Gentilly, Moka, and online.",
+  "scripts": {
+    "serve": "python -m http.server 4824",
+    "chapters": "node tools/notes.cjs",
+    "notes": "node tools/demo-notes.cjs",
+    "test": "node tools/test.cjs"
+  },
+  "devDependencies": {
+    "pdfjs-dist": "3.11.174",
+    "playwright-core": "1.48.2"
+  }
+}
